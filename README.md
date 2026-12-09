@@ -47,4 +47,8 @@ In week 2 tot en met 6 maak je een [formatieve toets](5_toetsen/) over de stof v
 - In het practicum: Python (numpy, scipy, matplotlib), in VS Code, Spyder, Jupyter of Google Colab.
 - Ter verdieping: J. van Kan, A. Segal, F. Vermolen, *Numerical Methods in Scientific Computing*, 2e druk, TU Delft OPEN Publishing, 2023 (vrij te downloaden).
 
+## Licentie
+
+(c) 2026 Nico Booij. Dit lesmateriaal valt onder [CC BY 4.0](LICENSE.md): je mag het delen en bewerken, als je de maker vermeldt.
+
 Versie 8 december 2026.
