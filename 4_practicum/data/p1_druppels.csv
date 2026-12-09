@@ -1,0 +1,5 @@
+bestand,r_mm,massa_g,T_pistool_ingesteld_C
+p1_druppel_r3_T150.csv,3,0.058,170
+p1_druppel_r5_T150.csv,5,0.244,170
+p1_druppel_r7_T150.csv,7,0.689,170
+p1_druppel_r5_T120.csv,5,0.251,140
