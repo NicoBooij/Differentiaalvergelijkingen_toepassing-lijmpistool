@@ -10,7 +10,7 @@ Smeltlijm is een thermoplast, net als het filament van een 3D-printer: je smelt 
 2. **[Lesdocument](2_lesdocument/)**: de theorie per week, met opgaven, uitwerkingen en het formuleblad.
 3. **[Practicum](4_practicum/)**: elke week een meting aan lijm, met een Python-startbestand en voorbeeldmetingen.
 4. **[Presentaties](3_presentaties/)**: de dia's van de theorielessen.
-5. **[Toetsen](5_toetsen/)**: de formatieve toetsen en het oefententamen.
+5. **[Toetsen](5_toetsen/)**: de formatieve toetsen.
 
 ## Weekoverzicht
 
@@ -37,7 +37,6 @@ In week 2 tot en met 6 maak je een [formatieve toets](5_toetsen/) over de stof v
 | Practicumhandleiding | [TW2_DV_Practicumhandleiding_261208.pdf](4_practicum/TW2_DV_Practicumhandleiding_261208.pdf) |
 | Python-startbestanden | [4_practicum/code](4_practicum/README.md#python-en-data) |
 | Voorbeeldmetingen | [4_practicum/data](4_practicum/README.md#python-en-data) |
-| Oefententamen | [TW2_DV_Oefententamen_261208.pdf](5_toetsen/oefententamen/TW2_DV_Oefententamen_261208.pdf) |
 
 **Alles in één keer downloaden:** [zip-bestand](https://github.com/NicoBooij/Differentiaalvergelijkingen_toepassing-lijmpistool/archive/refs/heads/main.zip). Dan heb je ook de Python-bestanden en de data in de goede mappen.
 
